@@ -3,7 +3,7 @@
    <ul>
      <li> Telegram
        <ul>
-         <li>Payments Processing</li>
+         <li><a href="https://github.com/IsaacOldton/chengine/wiki/Telegram-Payments-Processing">Payments Processing</a1. ></li>
        </ul>
      </li>
    </ul>
